@@ -1,0 +1,358 @@
+.right-head a {
+  color: inherit;
+}
+
+.right-head li.active {
+  color: #5935a4;
+}
+
+#t-hero {
+  background-color: #f6f2ff;
+}
+
+#t-hero .container {
+  padding-block: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.t-back {
+  font-size: 11px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.t-kicker {
+  display: block;
+  margin-top: 30px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+#t-hero h1 {
+  font-size: 44px;
+  line-height: 1.1;
+  margin-block: 12px 18px;
+}
+
+#t-hero h1 span {
+  display: block;
+  color: #8053d6;
+}
+
+#t-hero p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.t-btn {
+  display: inline-block;
+  background-color: #8053d6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(128, 83, 214, 0.3);
+}
+
+.t-visual {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  background-color: #e6e2ff;
+  border-radius: 50%;
+}
+
+.t-visual img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+  z-index: 2;
+}
+
+.t-chip {
+  position: absolute;
+  z-index: 3;
+  background-color: white;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 10px;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(43, 30, 70, 0.12);
+}
+
+.t-chip-html {
+  top: 10px;
+  left: -50px;
+  color: #e44d26;
+}
+
+.t-chip-css {
+  top: 40px;
+  right: -60px;
+  color: #2965f1;
+}
+
+.t-chip-js {
+  bottom: 20px;
+  left: -40px;
+  color: #d99a00;
+}
+
+#t-blocks .container {
+  padding-block: 70px;
+}
+
+#t-blocks h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-block: 12px 30px;
+}
+
+#t-blocks h2 .s3 {
+  display: block;
+}
+
+.t-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.t-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid #eeeaf7;
+  border-radius: 16px;
+  background-color: white;
+  transition: all 0.4s;
+}
+
+.t-card:hover {
+  border-color: #8053d6;
+  box-shadow: 0 18px 38px rgba(43, 30, 70, 0.09);
+}
+
+.t-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.t-num {
+  font-size: 11px;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.t-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.t-icon-html {
+  background-color: #fdeee9;
+  color: #e44d26;
+}
+
+.t-icon-css {
+  background-color: #e8effd;
+  color: #2965f1;
+}
+
+.t-icon-js {
+  background-color: #fdf5d3;
+  color: #d99a00;
+}
+
+.t-tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.t-tag-html {
+  color: #e44d26;
+}
+
+.t-tag-css {
+  color: #2965f1;
+}
+
+.t-tag-js {
+  color: #d99a00;
+}
+
+.t-card h3 {
+  font-size: 24px;
+  margin-block: 8px 10px;
+}
+
+.t-list {
+  margin: 16px 0 24px 18px;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.6);
+  line-height: 1.9;
+}
+
+.t-list-html li::marker {
+  color: #e44d26;
+}
+
+.t-list-css li::marker {
+  color: #2965f1;
+}
+
+.t-list-js li::marker {
+  color: #d99a00;
+}
+
+.t-card-foot {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid #eeeaf7;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: rgba(0, 0, 0, 0.4);
+}
+
+#t-build {
+  background-color: #faf9ff;
+}
+
+#t-build .container {
+  padding-block: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.t-build-img {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  background-color: #e6e2ff;
+  border-radius: 50%;
+}
+
+.t-build-img img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+}
+
+.t-build-text {
+  width: 50%;
+}
+
+.t-build-text h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-block: 12px;
+}
+
+.t-build-text h2 .s3 {
+  display: block;
+}
+
+.t-ideas {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 30px;
+}
+
+.t-idea {
+  display: flex;
+  gap: 12px;
+}
+
+.t-idea-num {
+  font-size: 10px;
+  color: #8053d6;
+  margin-top: 3px;
+}
+
+.t-idea h4 {
+  font-size: 13px;
+}
+
+.t-idea p {
+  margin-top: 3px;
+  font-size: 11px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+#t-cta {
+  background-color: #1f1a33;
+  color: white;
+}
+
+#t-cta .container {
+  padding-block: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.t-cta-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #a98ee8;
+}
+
+#t-cta h2 {
+  font-size: 40px;
+  margin-block: 14px;
+}
+
+#t-cta h2 span {
+  display: block;
+  color: #c4b5f5;
+}
+
+#t-cta p {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.t-cta-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-right: 100px;
+}
+
+.t-btn-white {
+  background-color: white;
+  color: #1f1a33;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.t-cta-link {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+}
